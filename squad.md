@@ -28,6 +28,7 @@ description: Invoca o Squad-Agência — orquestrador A00 + agentes especialista
 | Tráfego pago | A17 → A25 → catálogo performance |
 | Landing page | A15 → A16 → A17 → A22 |
 | Storytelling | A04/A07 → catálogo storytelling → A20 → A22 |
+| Transcriação regional PT-BR | Copywriter do formato → Copy Squad BR Transcreation Specialist → A20 → A21 → A22 → A25 |
 | Estratégia de marca | A01/A02 → catálogo brand-squad → A20 |
 | Oferta/funil | A04/A17 → catálogo hormozi-squad |
 
